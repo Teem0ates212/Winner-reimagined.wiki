@@ -1,0 +1,2 @@
+Welcome to the Winner-reimagined wiki!
+This is part autobiographical, part rebirth/rediscovery, part spiritual awakening.  Not a thing on this page can be proven or disproven either correct or false because I’ve made it that way on purpose. If any information becomes attached to this page either by myself or authors unknown and that information can either be proven or disproven it has been done without my knowledge of proof-ship. 
